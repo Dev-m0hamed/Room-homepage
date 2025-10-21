@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+
+body {
+  font-family: "League Spartan", sans-serif;
+}
+
+svg {
+  cursor: pointer;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  width: 100%;
+  opacity: 0;
+  transition: 300ms opacity;
+}
+.info {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: 300ms opacity;
+}
